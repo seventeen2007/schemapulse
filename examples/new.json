@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "customer": {"type": "string"},
+    "quantity": {"type": "number"},
+    "delivery": {"type": "string", "enum": ["standard"]},
+    "items": {"type": "array", "items": {"type": "object", "properties": {
+      "sku": {"type": "string", "description": "Internal catalog identifier"}, "notes": {"type": "string"}
+    }, "required": ["sku", "notes"]}},
+    "coupon": {"type": "string"}
+  },
+  "required": ["customer", "quantity", "delivery", "items"]
+}
