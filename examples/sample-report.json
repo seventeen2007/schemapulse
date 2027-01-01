@@ -1,0 +1,40 @@
+{
+  "direction": "request",
+  "summary": {
+    "breaking": 2,
+    "compatible": 2,
+    "ambiguous": 1
+  },
+  "changes": [
+    {
+      "path": "/properties/coupon",
+      "severity": "compatible",
+      "code": "optional-property-added",
+      "message": "New optional property is accepted."
+    },
+    {
+      "path": "/properties/delivery",
+      "severity": "breaking",
+      "code": "scalar-domain-narrowed",
+      "message": "New string scalar domain rejects at least one previously valid string value."
+    },
+    {
+      "path": "/properties/items/items/properties/notes",
+      "severity": "breaking",
+      "code": "property-required",
+      "message": "Previously optional property is now required."
+    },
+    {
+      "path": "/properties/items/items/properties/sku/description",
+      "severity": "ambiguous",
+      "code": "annotation-changed",
+      "message": "description annotation changed; review semantic intent."
+    },
+    {
+      "path": "/properties/quantity",
+      "severity": "compatible",
+      "code": "scalar-domain-expanded",
+      "message": "New number scalar domain accepts all previous values and more."
+    }
+  ]
+}
