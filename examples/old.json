@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "customer": {"type": "string"},
+    "quantity": {"type": "integer"},
+    "delivery": {"type": "string", "enum": ["standard", "express"]},
+    "items": {"type": "array", "items": {"type": "object", "properties": {
+      "sku": {"type": "string"}, "notes": {"type": "string"}
+    }, "required": ["sku"]}}
+  },
+  "required": ["customer", "quantity", "delivery", "items"]
+}
